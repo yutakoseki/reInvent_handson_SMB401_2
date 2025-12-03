@@ -1,0 +1,6 @@
+"id","__typename","account_username","country","createdAt","n_likes","n_posts","updatedAt"
+"d0dafe3e-8324-4046-bde7-3b583d32de21","SocialStats","workshopTravel2025","Iceland","2025-06-12T13:40:56.023Z","1","1","2025-06-12T14:01:19.870Z"
+"7ff91862-46ca-4896-992f-7eae656a9c94","SocialStats","workshopTravel2025","Indonesia","2025-05-23T12:06:34.332Z","4","1","2025-06-12T14:01:19.380Z"
+"dd666271-1556-4720-a4bf-d1d0d0983aff","SocialStats","workshopTravel2025","Philippines","2025-06-12T13:40:56.299Z","1","1","2025-06-12T14:01:19.643Z"
+"bdea6cca-967c-47d4-890f-e68cc875a5f4","SocialStats","workshopTravel2025","Sweden","2025-05-23T12:06:33.742Z","2","1","2025-06-12T14:01:19.143Z"
+"4373f602-abaf-4c71-8e81-1338315e471d","SocialStats","workshopTravel2025","Mexico","2025-05-23T12:06:34.021Z","9","3","2025-06-12T14:01:18.864Z"

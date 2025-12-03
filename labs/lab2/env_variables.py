@@ -1,0 +1,1 @@
+GATEWAY_URL = "https://YOUR_GATEWAY_ID.gateway.bedrock-agentcore.YOUR_REGION.amazonaws.com/mcp"

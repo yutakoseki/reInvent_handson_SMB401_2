@@ -1,0 +1,1 @@
+# Insert here the Strands Agent code present in Lab 3: Build Multi-Agent Systems with Amazon Bedrock AgentCore --> Create Multi-Agent System with Strands
